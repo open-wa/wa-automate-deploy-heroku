@@ -79,3 +79,29 @@ dist
 **.data.json
 **.node-persist**
 # end managed by open-wa
+
+# Local credentials and browser sessions
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.runtimeconfig*.json
+*.data.json
+*.data.zst
+*_IGNORE_*/
+credentials.json
+secrets.json
+service-account*.json
+*firebase-adminsdk*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.tfstate
+.turbo/
+newsession/
+.wwebjs_auth/
+.wwebjs_cache/
